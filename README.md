@@ -62,3 +62,4 @@ Set the low and high shelves to zero and spend a week only using the bypass swit
 Softube and Passive EQ Mk II are trademarks of Softube AB. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Product behaviour may differ between plugin versions and Windows builds.
 
 <!-- m:876e653710 -->
+
